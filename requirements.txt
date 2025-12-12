@@ -1,0 +1,16 @@
+ultralytics==8.3.0
+albumentations==1.4.8
+opencv-python
+torch
+torchvision
+
+onnx
+onnxruntime-gpu
+
+fastapi
+uvicorn[standard]
+
+pynvml
+psutil
+
+pytest

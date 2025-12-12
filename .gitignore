@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data
+datasets/
+*.engine
+*.onnx
+calibration.cache
+
+# Docker
+*.log

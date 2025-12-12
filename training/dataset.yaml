@@ -1,0 +1,18 @@
+path: /home/umutemre/cv-advanced-assessment/datasets/VisDrone
+
+train: train/images
+val: val/images
+
+nc: 10
+names: [
+  "pedestrian",
+  "person",
+  "car",
+  "van",
+  "bus",
+  "truck",
+  "motor",
+  "bicycle",
+  "awning-tricycle",
+  "tricycle"
+]
